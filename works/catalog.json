@@ -1,6 +1,33 @@
 [
   {
     "order": 1,
+    "slug": "distance",
+    "title": "距离",
+    "status": "listed",
+    "date": {
+      "value": "2025-05",
+      "source": "artist",
+      "confirmed": true,
+      "display": "25.5"
+    },
+    "medium": "综合媒介",
+    "format": "竖幅",
+    "image": {
+      "chatOrder": 5,
+      "asset": "assets/works/distance.jpg",
+      "alt": "机械手与藤蔓构成的手相向伸出，背景中有屏幕和垂落的线缆。",
+      "width": 1084,
+      "height": 1446
+    },
+    "paperFormat": "二开",
+    "dimensionsMm": {
+      "height": 780,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 2,
     "slug": "country",
     "title": "在乡下",
     "status": "listed",
@@ -27,51 +54,24 @@
     }
   },
   {
-    "order": 2,
-    "slug": "fruit",
-    "title": "果",
-    "status": "listed",
-    "date": {
-      "value": "2026-03-11",
-      "source": "inscription",
-      "confirmed": true,
-      "display": "26.3.11"
-    },
-    "medium": "丙烯",
-    "format": "横幅",
-    "image": {
-      "chatOrder": 2,
-      "asset": "assets/works/fruit.jpg",
-      "alt": "浅色衬布上的菠萝、水果和透明塑料袋。",
-      "width": 3987,
-      "height": 3049
-    },
-    "paperFormat": "四开",
-    "dimensionsMm": {
-      "height": 390,
-      "width": 540,
-      "approximate": true
-    }
-  },
-  {
     "order": 3,
-    "slug": "bottle-study",
-    "title": "瓶子写生",
+    "slug": "still-life-2",
+    "title": "静物2",
     "status": "listed",
     "date": {
-      "value": "2026-03-02",
-      "source": "inscription",
+      "value": "2026-01-24",
+      "source": "artist",
       "confirmed": true,
-      "display": "26.3.2"
+      "display": "26.1.24"
     },
-    "medium": "丙烯",
+    "medium": "水粉",
     "format": "方幅",
     "image": {
-      "chatOrder": 3,
-      "asset": "assets/works/bottle-study.jpg",
-      "alt": "俯视角度下，浅色背景上摆放着数只瓶子。",
-      "width": 1124,
-      "height": 1124
+      "chatOrder": 7,
+      "asset": "assets/works/still-life-2.jpg",
+      "alt": "紫红色衬布上的带盖玻璃罐、黄色果蔬和透明塑料袋。",
+      "width": 3024,
+      "height": 3024
     },
     "paperFormat": "由四开裁成正方形",
     "dimensionsMm": null
@@ -105,33 +105,56 @@
   },
   {
     "order": 5,
-    "slug": "distance",
-    "title": "距离",
+    "slug": "bottle-study",
+    "title": "瓶子写生",
     "status": "listed",
     "date": {
-      "value": "2025-05",
-      "source": "artist",
+      "value": "2026-03-02",
+      "source": "inscription",
       "confirmed": true,
-      "display": "25.5"
+      "display": "26.3.2"
     },
-    "medium": "综合媒介",
-    "format": "竖幅",
+    "medium": "丙烯",
+    "format": "方幅",
     "image": {
-      "chatOrder": 5,
-      "asset": "assets/works/distance.jpg",
-      "alt": "机械手与藤蔓构成的手相向伸出，背景中有屏幕和垂落的线缆。",
-      "width": 1084,
-      "height": 1446
+      "chatOrder": 3,
+      "asset": "assets/works/bottle-study.jpg",
+      "alt": "俯视角度下，浅色背景上摆放着数只瓶子。",
+      "width": 1124,
+      "height": 1124
     },
-    "paperFormat": "二开",
+    "paperFormat": "由四开裁成正方形",
+    "dimensionsMm": null
+  },
+  {
+    "order": 6,
+    "slug": "fruit",
+    "title": "果",
+    "status": "listed",
+    "date": {
+      "value": "2026-03-11",
+      "source": "inscription",
+      "confirmed": true,
+      "display": "26.3.11"
+    },
+    "medium": "丙烯",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 2,
+      "asset": "assets/works/fruit.jpg",
+      "alt": "浅色衬布上的菠萝、水果和透明塑料袋。",
+      "width": 3987,
+      "height": 3049
+    },
+    "paperFormat": "四开",
     "dimensionsMm": {
-      "height": 780,
+      "height": 390,
       "width": 540,
       "approximate": true
     }
   },
   {
-    "order": 6,
+    "order": 7,
     "slug": "observation",
     "title": "视察之间",
     "status": "listed",
@@ -151,29 +174,6 @@
       "height": 2885
     },
     "paperFormat": null,
-    "dimensionsMm": null
-  },
-  {
-    "order": 7,
-    "slug": "still-life-2",
-    "title": "静物2",
-    "status": "listed",
-    "date": {
-      "value": "2026-01-24",
-      "source": "artist",
-      "confirmed": true,
-      "display": "26.1.24"
-    },
-    "medium": "水粉",
-    "format": "方幅",
-    "image": {
-      "chatOrder": 7,
-      "asset": "assets/works/still-life-2.jpg",
-      "alt": "紫红色衬布上的带盖玻璃罐、黄色果蔬和透明塑料袋。",
-      "width": 3024,
-      "height": 3024
-    },
-    "paperFormat": "由四开裁成正方形",
     "dimensionsMm": null
   }
 ]
