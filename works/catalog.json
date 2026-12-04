@@ -8,7 +8,7 @@
       "value": "2025-05",
       "source": "artist",
       "confirmed": true,
-      "display": "25.5"
+      "display": "2025年5月"
     },
     "medium": "综合媒介",
     "format": "竖幅",
@@ -35,7 +35,7 @@
       "value": "2025-09-10",
       "source": "artist",
       "confirmed": true,
-      "display": "25.9.10"
+      "display": "2025年9月10日"
     },
     "medium": "水粉",
     "format": "横幅",
@@ -62,7 +62,7 @@
       "value": "2026-01-24",
       "source": "artist",
       "confirmed": true,
-      "display": "26.1.24"
+      "display": "2026年1月24日"
     },
     "medium": "水粉",
     "format": "方幅",
@@ -85,7 +85,7 @@
       "value": "2026-03-01",
       "source": "inscription",
       "confirmed": true,
-      "display": "26.3.1"
+      "display": "2026年3月1日"
     },
     "medium": "丙烯",
     "format": "横幅",
@@ -112,7 +112,7 @@
       "value": "2026-03-02",
       "source": "inscription",
       "confirmed": true,
-      "display": "26.3.2"
+      "display": "2026年3月2日"
     },
     "medium": "丙烯",
     "format": "方幅",
@@ -135,7 +135,7 @@
       "value": "2026-03-11",
       "source": "inscription",
       "confirmed": true,
-      "display": "26.3.11"
+      "display": "2026年3月11日"
     },
     "medium": "丙烯",
     "format": "横幅",
@@ -162,7 +162,7 @@
       "value": "2026-03",
       "source": "artist",
       "confirmed": true,
-      "display": "26.3"
+      "display": "2026年3月"
     },
     "medium": "综合媒介",
     "format": "横幅",
