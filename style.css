@@ -119,28 +119,31 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 }
 
 .home-page {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   min-height: 100dvh;
 }
 .site-bar {
+  grid-area: 1 / 1;
+  align-self: start;
+  z-index: 1;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
   gap: .75rem 2rem;
   padding: .9rem clamp(20px, 4.5vw, 72px);
-  border-bottom: 1px solid #d8d8d5;
+  background: rgb(247 247 245 / 68%);
 }
-.site-bar h1 { margin: 0; font-size: 1.25rem; font-weight: 500; letter-spacing: -.025em; }
+.site-bar h1 { margin: 0; font-size: 1.375rem; font-weight: 500; letter-spacing: -.025em; }
 .site-bar nav {
   display: flex;
   flex-wrap: wrap;
   gap: .4rem clamp(.85rem, 2vw, 1.8rem);
-  font-size: .8125rem;
+  font-size: .9375rem;
 }
 .site-bar nav a { padding-block: .3rem; }
-.home-portrait { flex: 1; position: relative; }
+.home-portrait { grid-area: 1 / 1; position: relative; }
 .home-portrait img {
   position: absolute;
   inset: 0;
@@ -148,6 +151,9 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   height: 100%;
   object-fit: cover;
   object-position: 50% 50%;
+}
+@media (max-width: 640px) {
+  .site-bar nav { column-gap: .625rem; }
 }
 @media (max-aspect-ratio: 5/4) {
   .home-portrait img { object-position: 36% 50%; }
@@ -158,3 +164,5 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .research-page h2 { font-size: 1.15rem; font-weight: 500; margin: 2.15rem 0 .8rem; }
 .research-page p { margin: 0 0 1.15rem; overflow-wrap: anywhere; }
 .research-page article a { text-decoration: underline; text-underline-offset: .2em; }
+
+.contact-email { margin: 1.5rem 0 0; overflow-wrap: anywhere; }
