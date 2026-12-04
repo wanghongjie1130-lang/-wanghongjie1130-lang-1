@@ -120,3 +120,42 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 }
 
 .poem-date { white-space: nowrap; }
+
+.portrait-unavailable .entrance-type {
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.entrance-type h1 { letter-spacing: -.045em; }
+.portrait-unavailable .entrance-type h1 {
+  font-size: clamp(28px, 4vw, 34px);
+  margin-bottom: 12px;
+}
+.gallery {
+  list-style: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  column-gap: clamp(28px, 7vw, 120px);
+  row-gap: clamp(40px, 8vw, 120px);
+  align-items: start;
+  margin: clamp(32px, 7vw, 88px) 0 5rem;
+  padding: 0;
+}
+.gallery img, .work-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.gallery-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: .85rem;
+  font-size: .875rem;
+}
+.gallery-caption time { color: #646464; flex: none; }
+.work-image { max-width: 66rem; margin-top: 2rem; }
+.work-image + .work-facts { margin-top: 1.5rem; }
+@media (max-width: 620px) {
+  .gallery { grid-template-columns: minmax(0, 1fr); }
+}
