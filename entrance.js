@@ -1,9 +1,9 @@
 const portrait = document.querySelector('.portrait');
 const enter = document.querySelector('.entrance-type a');
-const showMissingImage = () => document.body.classList.add('portrait-unavailable');
+const revealPortrait = () => document.body.classList.remove('portrait-unavailable');
 
-portrait.addEventListener('error', showMissingImage);
-if (portrait.complete && !portrait.naturalWidth) showMissingImage();
+portrait.addEventListener('load', revealPortrait, { once: true });
+if (portrait.complete && portrait.naturalWidth) revealPortrait();
 
 enter.addEventListener('click', (event) => {
   if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
