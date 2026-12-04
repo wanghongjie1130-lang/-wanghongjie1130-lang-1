@@ -182,3 +182,11 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 @media (max-width: 480px) {
   .collection header { flex-direction: column; gap: 16px; padding-bottom: 20px; }
 }
+
+.knowledge-base { max-width: 60rem; margin-inline: auto; }
+.knowledge-base video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 2rem;
+}
