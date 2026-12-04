@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       secret_url:
-        description: One-time JSON URL containing the SFTP password
-        required: true
+        description: Optional one-time credential URL if SCHOOL_SFTP_PASSWORD is unset
+        required: false
         type: string
 
 permissions:
@@ -24,6 +24,7 @@ jobs:
           cp -R entrance works writing about contact knowledge-base _school_site/
           if [ -d assets ]; then cp -R assets _school_site/; fi
           test -f _school_site/index.html
+          test -s _school_site/knowledge-base/showcase.mp4
 
       - name: Install SFTP client
         run: |
@@ -31,6 +32,7 @@ jobs:
           sudo apt-get install -y -qq lftp
 
       - name: Retrieve one-time credential
+        if: inputs.secret_url != ''
         env:
           SECRET_URL: ${{ inputs.secret_url }}
         run: |
@@ -46,8 +48,17 @@ jobs:
           SFTP_PORT: "10000"
           SFTP_USER: tianrunjie
           SFTP_DIRECTORY: /tianrunjie
+          SCHOOL_SFTP_PASSWORD: ${{ secrets.SCHOOL_SFTP_PASSWORD }}
         run: |
-          password="$(cat /tmp/school-sftp-password)"
+          if [ -s /tmp/school-sftp-password ]; then
+            password="$(cat /tmp/school-sftp-password)"
+          else
+            password="$SCHOOL_SFTP_PASSWORD"
+          fi
+          if [ -z "$password" ]; then
+            echo 'Set the SCHOOL_SFTP_PASSWORD repository secret or supply a one-time credential URL.' >&2
+            exit 1
+          fi
           lftp -u "$SFTP_USER,$password" "sftp://$SFTP_HOST:$SFTP_PORT" <<LFTP
           set sftp:auto-confirm yes
           set net:max-retries 2
@@ -62,8 +73,12 @@ jobs:
           for attempt in 1 2 3 4 5; do
             body="$(curl --fail --show-error --silent --max-time 30 "http://117.131.156.77:10780/?deploy=${GITHUB_SHA}")" || true
             if grep -q '<title>Amber Tian</title>' <<<"$body" && grep -q 'home-portrait' <<<"$body"; then
-              echo "School website verified."
-              exit 0
+              if curl --fail --silent --max-time 15 'http://117.131.156.77:10780/knowledge-base/' | grep -Fq './showcase.mp4' &&
+                 curl --fail --silent --location --range 0-31 --max-time 20 'http://117.131.156.77:10780/knowledge-base/showcase.mp4' -o /tmp/school-video-check &&
+                 head -c 16 /tmp/school-video-check | grep -aq 'ftyp'; then
+                echo "School homepage and recording verified."
+                exit 0
+              fi
             fi
             sleep 5
           done
