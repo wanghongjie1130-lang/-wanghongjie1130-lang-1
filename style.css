@@ -60,10 +60,15 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   white-space: break-spaces;
   overflow-wrap: anywhere;
   line-break: strict;
-  padding-bottom: 3rem;
 }
 
-.poem-date { white-space: nowrap; }
+.poem-date {
+  display: block;
+  margin: 2rem 0 3rem;
+  color: #bcb9b3;
+  font-size: .875rem;
+  white-space: nowrap;
+}
 
 .gallery {
   list-style: none;
