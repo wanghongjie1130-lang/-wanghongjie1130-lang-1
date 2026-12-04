@@ -133,7 +133,8 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   justify-content: space-between;
   gap: .75rem 2rem;
   padding: .9rem clamp(20px, 4.5vw, 72px);
-  background: rgb(247 247 245 / 68%);
+  background: rgb(22 24 26 / 57%);
+  color: #faf9f6;
 }
 .site-bar h1 { margin: 0; font-size: 1.375rem; font-weight: 500; letter-spacing: -.025em; }
 .site-bar nav {
