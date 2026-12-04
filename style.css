@@ -139,28 +139,30 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .site-bar {
   grid-area: 1 / 1;
   align-self: start;
-  justify-self: center;
+  justify-self: end;
   z-index: 1;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  justify-content: center;
-  gap: .25rem 1.75rem;
-  max-width: calc(100% - 1.5rem);
+  justify-content: flex-end;
+  gap: .15rem 1.1rem;
+  --photo-nav-inset: clamp(.75rem, 3vw, 3rem);
+  max-width: calc(100% - 3 * var(--photo-nav-inset));
   margin-top: max(.75rem, env(safe-area-inset-top));
-  padding: .36rem .9rem;
-  background: rgb(245 243 239 / 72%);
-  color: #202020;
+  margin-inline-end: var(--photo-nav-inset);
+  padding: .26rem .65rem;
+  background: rgb(180 180 180 / 72%);
+  color: #151515;
 }
-.site-bar h1 { margin: 0; font-size: 1.125rem; font-weight: 500; letter-spacing: -.025em; }
+.site-bar h1 { margin: 0; font-size: 1rem; font-weight: 500; letter-spacing: -.025em; }
 .site-bar nav {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-end;
   gap: .15rem clamp(.6rem, 1.2vw, 1.05rem);
-  font-size: .8125rem;
+  font-size: .75rem;
 }
-.site-bar nav a { padding-block: .3rem; }
+.site-bar nav a { padding-block: .28rem; }
 .home-portrait { grid-area: 1 / 1; position: relative; }
 .home-portrait img {
   position: absolute;
