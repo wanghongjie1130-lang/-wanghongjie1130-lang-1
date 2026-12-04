@@ -1,133 +1,6 @@
 [
   {
     "order": 1,
-    "slug": "distance",
-    "title": "距离",
-    "status": "listed",
-    "date": {
-      "value": "2025-05",
-      "source": "artist",
-      "confirmed": true,
-      "display": "2025年5月"
-    },
-    "medium": "综合媒介",
-    "format": "竖幅",
-    "image": {
-      "chatOrder": 5,
-      "asset": "assets/works/distance.jpg",
-      "alt": "机械手与藤蔓构成的手相向伸出，背景中有屏幕和垂落的线缆。",
-      "width": 1084,
-      "height": 1446
-    },
-    "paperFormat": "二开",
-    "dimensionsMm": {
-      "height": 780,
-      "width": 540,
-      "approximate": true
-    }
-  },
-  {
-    "order": 2,
-    "slug": "country",
-    "title": "在乡下",
-    "status": "listed",
-    "date": {
-      "value": "2025-09-10",
-      "source": "artist",
-      "confirmed": true,
-      "display": "2025年9月10日"
-    },
-    "medium": "水粉",
-    "format": "横幅",
-    "image": {
-      "chatOrder": 1,
-      "asset": "assets/works/country.jpg",
-      "alt": "三栏画面分别描绘白猫、棕马和金毛犬。",
-      "width": 1442,
-      "height": 1091
-    },
-    "paperFormat": "四开",
-    "dimensionsMm": {
-      "height": 390,
-      "width": 540,
-      "approximate": true
-    }
-  },
-  {
-    "order": 3,
-    "slug": "still-life-2",
-    "title": "静物2",
-    "status": "listed",
-    "date": {
-      "value": "2026-01-24",
-      "source": "artist",
-      "confirmed": true,
-      "display": "2026年1月24日"
-    },
-    "medium": "水粉",
-    "format": "方幅",
-    "image": {
-      "chatOrder": 7,
-      "asset": "assets/works/still-life-2.jpg",
-      "alt": "紫红色衬布上的带盖玻璃罐、黄色果蔬和透明塑料袋。",
-      "width": 3024,
-      "height": 3024
-    },
-    "paperFormat": "由四开裁成正方形",
-    "dimensionsMm": null
-  },
-  {
-    "order": 4,
-    "slug": "still-life",
-    "title": "静物",
-    "status": "listed",
-    "date": {
-      "value": "2026-03-01",
-      "source": "inscription",
-      "confirmed": true,
-      "display": "2026年3月1日"
-    },
-    "medium": "丙烯",
-    "format": "横幅",
-    "image": {
-      "chatOrder": 4,
-      "asset": "assets/works/still-life.jpg",
-      "alt": "浅色桌布上摆放着饮料瓶、罐子和一枚黄色水果。",
-      "width": 3522,
-      "height": 2462
-    },
-    "paperFormat": "四开",
-    "dimensionsMm": {
-      "height": 390,
-      "width": 540,
-      "approximate": true
-    }
-  },
-  {
-    "order": 5,
-    "slug": "bottle-study",
-    "title": "瓶子写生",
-    "status": "listed",
-    "date": {
-      "value": "2026-03-02",
-      "source": "inscription",
-      "confirmed": true,
-      "display": "2026年3月2日"
-    },
-    "medium": "丙烯",
-    "format": "方幅",
-    "image": {
-      "chatOrder": 3,
-      "asset": "assets/works/bottle-study.jpg",
-      "alt": "俯视角度下，浅色背景上摆放着数只瓶子。",
-      "width": 1124,
-      "height": 1124
-    },
-    "paperFormat": "由四开裁成正方形",
-    "dimensionsMm": null
-  },
-  {
-    "order": 6,
     "slug": "fruit",
     "title": "果",
     "status": "listed",
@@ -154,7 +27,57 @@
     }
   },
   {
-    "order": 7,
+    "order": 2,
+    "slug": "bottle-study",
+    "title": "瓶子写生",
+    "status": "listed",
+    "date": {
+      "value": "2026-03-02",
+      "source": "inscription",
+      "confirmed": true,
+      "display": "2026年3月2日"
+    },
+    "medium": "丙烯",
+    "format": "方幅",
+    "image": {
+      "chatOrder": 3,
+      "asset": "assets/works/bottle-study.jpg",
+      "alt": "俯视角度下，浅色背景上摆放着数只瓶子。",
+      "width": 1124,
+      "height": 1124
+    },
+    "paperFormat": "由四开裁成正方形",
+    "dimensionsMm": null
+  },
+  {
+    "order": 3,
+    "slug": "still-life",
+    "title": "静物",
+    "status": "listed",
+    "date": {
+      "value": "2026-03-01",
+      "source": "inscription",
+      "confirmed": true,
+      "display": "2026年3月1日"
+    },
+    "medium": "丙烯",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 4,
+      "asset": "assets/works/still-life.jpg",
+      "alt": "浅色桌布上摆放着饮料瓶、罐子和一枚黄色水果。",
+      "width": 3522,
+      "height": 2462
+    },
+    "paperFormat": "四开",
+    "dimensionsMm": {
+      "height": 390,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 4,
     "slug": "observation",
     "title": "视察之间",
     "status": "listed",
@@ -175,5 +98,82 @@
     },
     "paperFormat": null,
     "dimensionsMm": null
+  },
+  {
+    "order": 5,
+    "slug": "still-life-2",
+    "title": "静物2",
+    "status": "listed",
+    "date": {
+      "value": "2026-01-24",
+      "source": "artist",
+      "confirmed": true,
+      "display": "2026年1月24日"
+    },
+    "medium": "水粉",
+    "format": "方幅",
+    "image": {
+      "chatOrder": 7,
+      "asset": "assets/works/still-life-2.jpg",
+      "alt": "紫红色衬布上的带盖玻璃罐、黄色果蔬和透明塑料袋。",
+      "width": 3024,
+      "height": 3024
+    },
+    "paperFormat": "由四开裁成正方形",
+    "dimensionsMm": null
+  },
+  {
+    "order": 6,
+    "slug": "country",
+    "title": "在乡下",
+    "status": "listed",
+    "date": {
+      "value": "2025-09-10",
+      "source": "artist",
+      "confirmed": true,
+      "display": "2025年9月10日"
+    },
+    "medium": "水粉",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 1,
+      "asset": "assets/works/country.jpg",
+      "alt": "三栏画面分别描绘白猫、棕马和金毛犬。",
+      "width": 1442,
+      "height": 1091
+    },
+    "paperFormat": "四开",
+    "dimensionsMm": {
+      "height": 390,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 7,
+    "slug": "distance",
+    "title": "距离",
+    "status": "listed",
+    "date": {
+      "value": "2025-05",
+      "source": "artist",
+      "confirmed": true,
+      "display": "2025年5月"
+    },
+    "medium": "综合媒介",
+    "format": "竖幅",
+    "image": {
+      "chatOrder": 5,
+      "asset": "assets/works/distance.jpg",
+      "alt": "机械手与藤蔓构成的手相向伸出，背景中有屏幕和垂落的线缆。",
+      "width": 1084,
+      "height": 1446
+    },
+    "paperFormat": "二开",
+    "dimensionsMm": {
+      "height": 780,
+      "width": 540,
+      "approximate": true
+    }
   }
 ]
