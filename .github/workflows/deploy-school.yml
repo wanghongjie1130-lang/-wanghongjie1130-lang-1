@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p _school_site
           cp index.html style.css entrance.js _school_site/
-          cp -R works writing about contact _school_site/
+          cp -R entrance works writing about contact _school_site/
           if [ -d assets ]; then cp -R assets _school_site/; fi
           test -f _school_site/index.html
 
@@ -61,7 +61,7 @@ jobs:
         run: |
           for attempt in 1 2 3 4 5; do
             body="$(curl --fail --show-error --silent --max-time 30 "http://117.131.156.77:10780/?deploy=${GITHUB_SHA}")" || true
-            if grep -q '<title>Amber Tian</title>' <<<"$body" && grep -q 'entrance.js' <<<"$body"; then
+            if grep -q '<title>Amber Tian</title>' <<<"$body" && grep -q 'home-feature' <<<"$body"; then
               echo "School website verified."
               exit 0
             fi
