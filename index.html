@@ -7,9 +7,9 @@
   <link rel="preload" href="./assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
 </head>
-<body class="collection home-page">
-  <header>
-    <h1>Amber Tian</h1>
+<body class="home-page">
+  <header class="site-bar">
+    <h1><a href="./" aria-current="page">Amber Tian</a></h1>
     <nav aria-label="Main">
       <a href="./works/">Works</a>
       <a href="./writing/">Writing</a>
@@ -18,13 +18,8 @@
       <a href="./knowledge-base/" lang="zh-CN">个人知识库展示</a>
     </nav>
   </header>
-  <main class="home-feature">
-    <a href="./works/country/">
-      <figure>
-        <img class="work-image" src="./assets/works/country.jpg" width="1442" height="1091" alt="Three painted panels showing a cat, a horse, and a dog" fetchpriority="high">
-        <figcaption class="gallery-caption"><span lang="zh-CN">在乡下</span><time datetime="2025-09-10">25.9.10</time></figcaption>
-      </figure>
-    </a>
+  <main class="home-portrait">
+    <img src="./assets/homepage-portrait.jpg" alt="Amber Tian outdoors at dusk" fetchpriority="high" onerror="this.hidden = true">
   </main>
 </body>
 </html>

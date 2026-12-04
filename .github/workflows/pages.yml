@@ -28,7 +28,7 @@ jobs:
       - name: Prepare public site files
         run: |
           mkdir _site
-          cp index.html style.css entrance.js _site/
+          cp index.html style.css _site/
           cp -R entrance works writing about contact knowledge-base _site/
           if [ -d assets ]; then cp -R assets _site/; fi
       - name: Upload site
