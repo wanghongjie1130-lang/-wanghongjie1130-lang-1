@@ -92,12 +92,15 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .writing-section { margin-top: 3rem; }
 .writing-section h2 { color: #646464; font-size: .875rem; font-weight: 400; }
 .writing-section .work-list { margin-top: 1rem; }
-.poem-page h1 { margin-bottom: .25rem; }
-.poem-spaced h1 { margin-bottom: 1.85rem; }
+.poem-page h1 { margin-bottom: .5lh; }
+.poem-spaced h1 { margin-bottom: 1lh; }
 .poem-text {
   max-width: 40rem;
   line-height: 1.85;
-  white-space: pre-wrap;
+  white-space: break-spaces;
   overflow-wrap: anywhere;
+  line-break: strict;
   padding-bottom: 3rem;
 }
+
+.poem-date { white-space: nowrap; }
