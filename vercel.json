@@ -1,7 +1,0 @@
-{
-  "functions": {
-    "api/makeup-tryon.js": {
-      "maxDuration": 60
-    }
-  }
-}

@@ -1,0 +1,165 @@
+[
+  {
+    "order": 1,
+    "slug": "country",
+    "title": "在乡下",
+    "status": "listed",
+    "date": {
+      "value": "2025-09-10",
+      "source": "artist",
+      "confirmed": true,
+      "display": "25.9.10"
+    },
+    "medium": "水粉",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 1,
+      "asset": null,
+      "alt": "三栏画面分别描绘白猫、棕马和金毛犬。"
+    },
+    "paperFormat": "四开",
+    "dimensionsMm": {
+      "height": 390,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 2,
+    "slug": "fruit",
+    "title": "果",
+    "status": "listed",
+    "date": {
+      "value": "2026-03-11",
+      "source": "inscription",
+      "confirmed": true,
+      "display": "26.3.11"
+    },
+    "medium": "丙烯",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 2,
+      "asset": null,
+      "alt": "浅色衬布上的菠萝、水果和透明塑料袋。"
+    },
+    "paperFormat": "四开",
+    "dimensionsMm": {
+      "height": 390,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 3,
+    "slug": "bottle-study",
+    "title": "瓶子写生",
+    "status": "listed",
+    "date": {
+      "value": "2026-03-02",
+      "source": "inscription",
+      "confirmed": true,
+      "display": "26.3.2"
+    },
+    "medium": "丙烯",
+    "format": "方幅",
+    "image": {
+      "chatOrder": 3,
+      "asset": null,
+      "alt": "俯视角度下，浅色背景上摆放着数只瓶子。"
+    },
+    "paperFormat": "由四开裁成正方形",
+    "dimensionsMm": null
+  },
+  {
+    "order": 4,
+    "slug": "still-life",
+    "title": "静物",
+    "status": "listed",
+    "date": {
+      "value": "2026-03-01",
+      "source": "inscription",
+      "confirmed": true,
+      "display": "26.3.1"
+    },
+    "medium": "丙烯",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 4,
+      "asset": null,
+      "alt": "浅色桌布上摆放着饮料瓶、罐子和一枚黄色水果。"
+    },
+    "paperFormat": "四开",
+    "dimensionsMm": {
+      "height": 390,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 5,
+    "slug": "distance",
+    "title": "距离",
+    "status": "listed",
+    "date": {
+      "value": "2025-05",
+      "source": "artist",
+      "confirmed": true,
+      "display": "25.5"
+    },
+    "medium": "综合媒介",
+    "format": "竖幅",
+    "image": {
+      "chatOrder": 5,
+      "asset": null,
+      "alt": "机械手与藤蔓构成的手相向伸出，背景中有屏幕和垂落的线缆。"
+    },
+    "paperFormat": "二开",
+    "dimensionsMm": {
+      "height": 780,
+      "width": 540,
+      "approximate": true
+    }
+  },
+  {
+    "order": 6,
+    "slug": "observation",
+    "title": "视察之间",
+    "status": "listed",
+    "date": {
+      "value": "2026-03",
+      "source": "artist",
+      "confirmed": true,
+      "display": "26.3"
+    },
+    "medium": "综合媒介",
+    "format": "横幅",
+    "image": {
+      "chatOrder": 6,
+      "asset": null,
+      "alt": "网格背景上叠置眼睛图像、窗口、波形和环状线条。"
+    },
+    "paperFormat": null,
+    "dimensionsMm": null
+  },
+  {
+    "order": 7,
+    "slug": "still-life-2",
+    "title": "静物2",
+    "status": "listed",
+    "date": {
+      "value": "2026-01-24",
+      "source": "artist",
+      "confirmed": true,
+      "display": "26.1.24"
+    },
+    "medium": "水粉",
+    "format": "方幅",
+    "image": {
+      "chatOrder": 7,
+      "asset": null,
+      "alt": "紫红色衬布上的带盖玻璃罐、黄色果蔬和透明塑料袋。"
+    },
+    "paperFormat": "由四开裁成正方形",
+    "dimensionsMm": null
+  }
+]
