@@ -7,8 +7,9 @@
 }
 :root {
   font-family: "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color: #202020;
-  background: #f7f7f5;
+  color-scheme: dark;
+  color: #eae8e4;
+  background: #1a1b1c;
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
@@ -23,7 +24,6 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   gap: 20px;
   align-items: baseline;
   padding-bottom: 26px;
-  border-bottom: 1px solid #d8d8d5;
 }
 .collection nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; }
 .collection h1 { margin: 15vh 0 0; font-size: 30px; font-weight: 400; }
@@ -32,9 +32,9 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   margin: 2.5rem 0 0;
   padding: 0;
   list-style: none;
-  border-top: 1px solid #d8d8d5;
+  border-top: 1px solid #3a3b3d;
 }
-.work-list li { border-bottom: 1px solid #d8d8d5; }
+.work-list li { border-bottom: 1px solid #3a3b3d; }
 .work-list a {
   display: flex;
   align-items: baseline;
@@ -42,7 +42,7 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   gap: 1rem;
   padding: 1rem 0;
 }
-.work-list time, .work-facts dt, .work-back { color: #646464; font-size: .875rem; }
+.work-list time, .work-facts dt, .work-back { color: #bcb9b3; font-size: .875rem; }
 .work-list time { flex: none; font-variant-numeric: tabular-nums; }
 .work-detail { margin-top: 12vh; }
 .work-detail h1 { margin: 2.5rem 0 1.5rem; }
@@ -50,7 +50,7 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .work-facts dd { margin: 0; }
 
 .writing-section { margin-top: 3rem; }
-.writing-section h2 { color: #646464; font-size: .875rem; font-weight: 400; }
+.writing-section h2 { color: #bcb9b3; font-size: .875rem; font-weight: 400; }
 .writing-section .work-list { margin-top: 1rem; }
 .poem-page h1 { margin-bottom: .5lh; }
 .poem-spaced h1 { margin-bottom: 1lh; }
@@ -83,7 +83,6 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .gallery-image {
   display: block;
   aspect-ratio: 4 / 5;
-  background: #eeede9;
 }
 .gallery-image img {
   display: block;
@@ -98,7 +97,7 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   font-size: 1rem;
 }
 .gallery-caption time {
-  color: #444;
+  color: #bcb9b3;
   font-size: .875rem;
   font-variant-numeric: tabular-nums;
 }
@@ -140,23 +139,26 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .site-bar {
   grid-area: 1 / 1;
   align-self: start;
+  justify-self: center;
   z-index: 1;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  justify-content: space-between;
-  gap: .75rem 2rem;
-  padding: .9rem clamp(20px, 4.5vw, 72px);
-  background: rgb(17 19 21 / 42%);
-  color: #fff;
-  text-shadow: 0 1px 2px #111, 0 0 5px rgb(0 0 0 / 70%);
+  justify-content: center;
+  gap: .25rem 1.75rem;
+  max-width: calc(100% - 1.5rem);
+  margin-top: max(.75rem, env(safe-area-inset-top));
+  padding: .36rem .9rem;
+  background: rgb(245 243 239 / 72%);
+  color: #202020;
 }
-.site-bar h1 { margin: 0; font-size: 1.375rem; font-weight: 500; letter-spacing: -.025em; }
+.site-bar h1 { margin: 0; font-size: 1.125rem; font-weight: 500; letter-spacing: -.025em; }
 .site-bar nav {
   display: flex;
   flex-wrap: wrap;
-  gap: .4rem clamp(.85rem, 2vw, 1.8rem);
-  font-size: .9375rem;
+  justify-content: center;
+  gap: .15rem clamp(.6rem, 1.2vw, 1.05rem);
+  font-size: .8125rem;
 }
 .site-bar nav a { padding-block: .3rem; }
 .home-portrait { grid-area: 1 / 1; position: relative; }
@@ -168,14 +170,16 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
   object-fit: cover;
   object-position: 50% 50%;
 }
-@media (max-width: 640px) {
-  .site-bar nav { column-gap: .625rem; }
+@media (max-width: 480px) {
+  .site-bar { column-gap: .85rem; }
+  .site-bar nav { column-gap: .55rem; }
 }
 @media (max-aspect-ratio: 5/4) {
   .home-portrait img { object-position: 36% 50%; }
 }
 
-.research-page article { max-width: 43rem; line-height: 1.9; }
+.research-page { max-width: 43rem; margin-inline: auto; }
+.research-page article { line-height: 1.9; }
 .research-page h1 { font-size: clamp(1.55rem, 4vw, 2rem); line-height: 1.4; }
 .research-page h2 { font-size: 1.15rem; font-weight: 500; margin: 2.15rem 0 .8rem; }
 .research-page p { margin: 0 0 1.15rem; overflow-wrap: anywhere; }
