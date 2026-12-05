@@ -197,3 +197,7 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .about-bio { max-width: 37rem; }
 .about-bio h1 { font-weight: 500; }
 .about-bio p { line-height: 1.75; margin: 1.25rem 0 0; }
+
+.work-description { max-width: 38rem; margin: 2rem 0 3rem; }
+.work-description h2 { margin: 0 0 .65rem; font-size: .875rem; font-weight: 500; color: #bcb9b3; }
+.work-description p { margin: 0; line-height: 1.8; }

@@ -24,7 +24,9 @@
       "height": 390,
       "width": 540,
       "approximate": true
-    }
+    },
+    "description": "菠萝斜向伸出画面上方，红色水果聚在前景。透明塑料袋的褶皱掠过果皮，浅色衬布上的笔触把几处亮色连在一起。",
+    "support": null
   },
   {
     "order": 2,
@@ -47,7 +49,9 @@
       "height": 1124
     },
     "paperFormat": "由四开裁成正方形",
-    "dimensionsMm": null
+    "dimensionsMm": null,
+    "description": "画面从较高的角度看向几只瓶子。蓝、白、红三种瓶盖在浅色背景上错落排列，透明瓶身的反光和阴影交叠在一起。",
+    "support": null
   },
   {
     "order": 3,
@@ -74,7 +78,9 @@
       "height": 390,
       "width": 540,
       "approximate": true
-    }
+    },
+    "description": "几只饮料瓶在画面右侧聚拢，金色罐子立在前景，左侧留出一枚黄色水果。浅色桌布把散开的物件连在同一片光里。",
+    "support": null
   },
   {
     "order": 4,
@@ -97,7 +103,9 @@
       "height": 2885
     },
     "paperFormat": null,
-    "dimensionsMm": null
+    "dimensionsMm": null,
+    "description": "眼睛出现在重叠的窗口中。网格、波形和手绘环线穿过不同区域，把视线从窗口引向画面边缘，再拉回眼睛所在的位置。",
+    "support": null
   },
   {
     "order": 5,
@@ -120,7 +128,9 @@
       "height": 3024
     },
     "paperFormat": "由四开裁成正方形",
-    "dimensionsMm": null
+    "dimensionsMm": null,
+    "description": "带盖的玻璃罐与黄色果蔬并置，透明塑料袋横过前景。玻璃和塑料上的亮斑落在紫红衬布之间，衬布的褶皱占据画面下半部。",
+    "support": null
   },
   {
     "order": 6,
@@ -147,7 +157,9 @@
       "height": 390,
       "width": 540,
       "approximate": true
-    }
+    },
+    "description": "白猫、棕马和金毛犬分列在三个竖向画面里。浅色分隔留出间距，灰绿与土色笔触在三块背景中反复出现。",
+    "support": null
   },
   {
     "order": 7,
@@ -174,6 +186,8 @@
       "height": 780,
       "width": 540,
       "approximate": true
-    }
+    },
+    "description": "机械手和由藤蔓构成的手从两侧相向伸出，指尖之间留有空隙。屏幕、垂落的线缆和植物围绕着这个间隙展开。",
+    "support": null
   }
 ]
