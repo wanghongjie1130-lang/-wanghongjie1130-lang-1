@@ -10,5 +10,10 @@ function showPoem() {
   }
 }
 
-addEventListener('hashchange', showPoem);
+addEventListener('hashchange', () => {
+  showPoem();
+  if (matchMedia('(max-width: 700px)').matches) {
+    poems.find(poem => !poem.hidden).scrollIntoView();
+  }
+});
 showPoem();
