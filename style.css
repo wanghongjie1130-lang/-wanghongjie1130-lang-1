@@ -211,6 +211,7 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 }
 .notes-gallery figure { margin: 0; }
 .notes-gallery img { display: block; width: 100%; height: auto; }
+.notes-gallery figcaption { margin-top: .7rem; color: #bcb9b3; font-size: .875rem; }
 @media (max-width: 620px) {
   .notes-gallery { grid-template-columns: minmax(0, 1fr); }
 }
