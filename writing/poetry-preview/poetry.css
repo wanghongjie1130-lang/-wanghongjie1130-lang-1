@@ -1,0 +1,44 @@
+.poetry-header {
+  max-width: 78rem;
+  margin-inline: auto;
+  padding: 1.6rem clamp(1.25rem, 6vw, 5rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: .9rem;
+}
+.poetry-header a:first-child { font-size: 1.125rem; font-weight: 500; }
+.poetry-book {
+  display: grid;
+  grid-template-columns: minmax(14rem, 1fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: clamp(2.5rem, 8vw, 8rem);
+  max-width: 78rem;
+  margin-inline: auto;
+  padding: clamp(2rem, 7vw, 5.5rem) clamp(1.25rem, 6vw, 5rem);
+}
+.poetry-index h1,
+.poetry-reading h2 {
+  margin: 0;
+  font-weight: 400;
+}
+.poetry-index h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.poetry-index p { margin: 1rem 0 2.4rem; color: #bcb9b3; line-height: 1.8; }
+.poetry-index ul { list-style: none; padding: 0; margin: 0; }
+.poetry-index li { border-top: 1px solid #3a3b3d; }
+.poetry-index li:last-child { border-bottom: 1px solid #3a3b3d; }
+.poetry-index li a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .35rem 1rem;
+  padding-block: .85rem;
+}
+.poetry-index time { color: #bcb9b3; font-size: .8125rem; }
+.poetry-index a[aria-current] { color: #fff; text-decoration: underline; text-underline-offset: .35em; }
+.poetry-reading article { max-width: 34rem; padding-block: .15rem 3rem; }
+.poetry-reading h2 { margin-bottom: 1.75rem; font-size: 1.6rem; }
+.poetry-reading footer { margin-top: 2.5rem; }
+@media (max-width: 700px) {
+  .poetry-book { grid-template-columns: minmax(0, 1fr); }
+}
