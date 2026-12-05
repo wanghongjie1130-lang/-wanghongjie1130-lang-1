@@ -227,3 +227,14 @@ a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
 .about-bio h1 { margin-top: 1rem; }
 .about-language a[aria-current="page"] { color: #eae8e4; }
 .about-language a { color: #bcb9b3; }
+
+.poem-intro {
+  max-width: 31rem;
+  margin: 1.25rem 0 2rem;
+  padding-inline-start: .85rem;
+  border-inline-start: 1px solid #79746c;
+  color: #bcb9b3;
+  font-size: .9375rem;
+  line-height: 1.75;
+}
+.poem-intro p { margin: 0; }
