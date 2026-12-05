@@ -109,6 +109,30 @@
   },
   {
     "order": 5,
+    "slug": "strawberries",
+    "title": "草莓",
+    "status": "listed",
+    "date": {
+      "value": "2026-02",
+      "source": "artist",
+      "confirmed": true,
+      "display": "2026年2月"
+    },
+    "medium": null,
+    "format": "横幅",
+    "image": {
+      "asset": "assets/works/strawberries.jpg",
+      "alt": "由十二格组成的草莓作品，包含完整果实、叶片和果肉局部。",
+      "width": 3846,
+      "height": 2810
+    },
+    "paperFormat": "四开",
+    "dimensionsMm": null,
+    "description": "十二格里反复出现草莓，有时是一整颗，有时只留下果肉、籽或叶片的局部。红、绿、黑、白在各格之间交替，让同一个形象呈现出不同的尺度与质感。",
+    "support": null
+  },
+  {
+    "order": 6,
     "slug": "still-life-2",
     "title": "静物2",
     "status": "listed",
@@ -133,7 +157,7 @@
     "support": null
   },
   {
-    "order": 6,
+    "order": 7,
     "slug": "country",
     "title": "在乡下",
     "status": "listed",
@@ -162,7 +186,7 @@
     "support": null
   },
   {
-    "order": 7,
+    "order": 8,
     "slug": "distance",
     "title": "距离",
     "status": "listed",

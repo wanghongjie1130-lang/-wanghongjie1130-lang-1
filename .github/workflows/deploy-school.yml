@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p _school_site
           cp index.html style.css _school_site/
-          cp -R entrance works writing about contact knowledge-base _school_site/
+          cp -R entrance works writing notes about contact knowledge-base _school_site/
           if [ -d assets ]; then cp -R assets _school_site/; fi
           test -f _school_site/index.html
           test -s _school_site/knowledge-base/showcase.mp4
